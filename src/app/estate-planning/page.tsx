@@ -70,7 +70,7 @@ const planningServices = [
 
 export const metadata = pageMetadata(
   'Estate Planning & Islamic Wills and Trusts',
-  'Wills, trusts, powers of attorney, medical directives, guardianship, and Islamic estate planning from Haq Law Firm, serving individuals and families in Maryland.',
+  'Wills, trusts, powers of attorney, medical directives, guardianship, and Islamic estate planning from Haq Law Firm, serving individuals and families.',
   '/estate-planning',
 )
 
@@ -89,10 +89,9 @@ export default function EstatePlanning() {
             <p className="mt-6 max-w-xl text-xl text-warm-600">
               A good estate plan isn&apos;t just paperwork — it&apos;s peace of
               mind for you and clarity for the people you love. I help
-              individuals and families across Maryland create wills, trusts, and
-              directives that reflect their wishes — including Muslim clients
-              who want an estate plan structured around Islamic inheritance
-              principles.
+              individuals and families create wills, trusts, and directives that
+              reflect their wishes — including Muslim clients who want an estate
+              plan structured around Islamic inheritance principles.
             </p>
             <Button href="/contact" className="mt-10">
               Schedule a Consultation
@@ -207,27 +206,23 @@ export default function EstatePlanning() {
               <p className="text-lg">
                 Islamic inheritance law (Fara&apos;id) sets out faith-based
                 principles for distributing a Muslim&apos;s estate. Without a
-                valid estate plan, Maryland intestacy law determines how your
+                valid estate plan, state intestacy law determines how your
                 probate estate passes to your heirs. I help Muslim individuals
                 and families create wills and trusts that honor their faith and
-                meet Maryland&apos;s legal requirements.
+                meet the legal requirements of your state.
               </p>
               <h3 className="mt-8 font-display text-xl font-semibold text-white">
                 What I help with
               </h3>
               <ul className="mt-5 list-disc space-y-3 pl-5 marker:text-gold-200">
-                <li>
-                  Drafting a Wasiyyah (Islamic will) that meets Maryland law
-                </li>
+                <li>Drafting a Wasiyyah (Islamic will) that meets state law</li>
                 <li>
                   Structuring trusts to reflect Fara&apos;id inheritance shares
                 </li>
+                <li>Coordinating bequests for charity or non-heirs</li>
                 <li>
-                  Coordinating bequests for charity or non-heirs
-                </li>
-                <li>
-                  Explaining how Islamic inheritance wishes interact with
-                  Maryland law
+                  Explaining how Islamic inheritance wishes interact with state
+                  law
                 </li>
                 <li>
                   Updating existing wills and trusts to reflect your Islamic
@@ -235,8 +230,8 @@ export default function EstatePlanning() {
                 </li>
               </ul>
               <p className="mt-8 rounded-2xl bg-burgundy-950/40 p-6 text-sm text-burgundy-100">
-                My role is legal drafting and compliance with Maryland law.
-                Please consult your own religious advisor about matters of fiqh,
+                My role is legal drafting and compliance with state law. Please
+                consult your own religious advisor about matters of fiqh,
                 including the inheritance shares and bequests appropriate to
                 your circumstances. We can use that guidance when preparing your
                 plan.

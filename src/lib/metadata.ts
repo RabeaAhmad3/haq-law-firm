@@ -4,7 +4,7 @@ export const homeTitle =
   'Haq Law Firm | Estate Planning, Islamic Wills & Trusts, Employment & Civil Rights Law'
 
 export const homeDescription =
-  'Haq Law Firm provides wills, trusts, and Islamic estate planning in Maryland, plus employment discrimination and civil rights representation.'
+  'Haq Law Firm provides wills, trusts, and Islamic estate planning, plus employment discrimination and civil rights representation.'
 
 export function pageMetadata(
   title: string,

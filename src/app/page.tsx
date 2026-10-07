@@ -85,8 +85,7 @@ function Mission() {
               </p>
               <p className="mt-2 text-burgundy-100">
                 Haq Law Firm is built on a commitment to making the world a
-                better place both inside and outside the courtroom. That is
-                why{' '}
+                better place both inside and outside the courtroom. That is why{' '}
                 <span className="font-semibold text-gold-400">
                   a portion of our profits are donated to people who need it the
                   most
@@ -158,10 +157,10 @@ function IslamicPlanningPreview() {
             Why Islamic Estate Planning Matters
           </h2>
           <p className="mt-6 text-lg text-warm-700">
-            Without a plan that accounts for your wishes, Maryland intestacy law
+            Without a plan that accounts for your wishes, state intestacy law
             determines who inherits your probate estate. I help Muslim families
             create wills and trusts that reflect Islamic inheritance principles
-            and meet Maryland&apos;s legal requirements.
+            and meet the legal requirements of their state.
           </p>
           <Link
             href="/estate-planning#islamic-estate-planning"
