@@ -91,7 +91,7 @@ export default function MarylandEstatePlanning() {
         {
           question: 'Does a Maryland will need to be notarized?',
           answer:
-            'No. Maryland requires two credible witnesses, not a notary. Many plans still include a notarized self-proving affidavit or are signed in a formal ceremony to make administration easier later.',
+            'No. Maryland requires two credible witnesses, not a notary. Signing in a supervised ceremony, with adult witnesses who receive nothing under the will and can be reached later, helps avoid disputes during probate.',
         },
         {
           question: 'How long does probate take in Maryland?',

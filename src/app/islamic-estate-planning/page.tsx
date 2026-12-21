@@ -71,7 +71,7 @@ export default function IslamicEstatePlanning() {
         {
           heading: 'How Maryland law interacts with Islamic inheritance',
           paragraphs: [
-            "Maryland law generally lets you leave your property as you choose, which is what makes an Islamic will possible. One important exception is the surviving spouse's elective share: a spouse who is left less can elect to take one-third of the net estate if you have surviving children or descendants, or one-half if you do not. Under fara'id, a wife's share is typically one-eighth when there are children, so this difference should be addressed directly, for example through a written agreement between spouses.",
+            "Maryland law generally lets you leave your property as you choose, which is what makes an Islamic will possible. One important exception is the surviving spouse's elective share: a spouse who is left less can elect to take one-third of the estate subject to election if you have surviving children or descendants, or one-half if you do not. That estate is broader than what passes under your will: it also counts revocable trusts, jointly owned property and certain lifetime transfers. Under fara'id, a wife's share is typically one-eighth when there are children, so this difference should be addressed directly, for example through a written agreement between spouses.",
             'Assets that pass by beneficiary designation or joint ownership also bypass a will entirely. A plan that only changes your will can leave much of your estate outside Islamic distribution. Reviewing every account and title is part of the work.',
           ],
         },
@@ -128,7 +128,7 @@ export default function IslamicEstatePlanning() {
         {
           question: 'Can my spouse override my Islamic will?',
           answer:
-            'In Maryland, a surviving spouse can choose the statutory elective share — one-third of the net estate with surviving descendants, one-half without — instead of what the will provides. Couples who both want Islamic distribution can address this in writing as part of their planning.',
+            'In Maryland, a surviving spouse can choose the statutory elective share — one-third of the estate subject to election with surviving descendants, one-half without — instead of what the will provides. That estate includes revocable trusts and jointly owned property, so a trust alone does not avoid it. Couples who both want Islamic distribution can address this in writing as part of their planning.',
         },
         {
           question: 'Can I name a guardian for my children in an Islamic will?',
