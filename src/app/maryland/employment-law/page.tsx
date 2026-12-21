@@ -45,16 +45,23 @@ export default function MarylandEmploymentLaw() {
         question:
           'How long do I have to file a discrimination complaint in Maryland?',
         answer:
-          'In most cases, you must file a charge with the Maryland Commission on Civil Rights (MCCR) or the EEOC within 300 days of the discriminatory act. Some claims, such as harassment and claims under county human rights laws, follow different deadlines, so speak with an attorney as early as possible.',
+          'In most cases, you must file a charge with the Maryland Commission on Civil Rights (MCCR) or the EEOC within 300 days of the discriminatory act. Harassment complaints under Maryland law can be filed with the MCCR within two years, and county human rights laws have their own deadlines, so speak with an attorney as early as possible.',
       }}
       sections={[
         {
           heading: 'Laws that protect Maryland workers',
           bullets: [
-            'Maryland Fair Employment Practices Act — prohibits discrimination based on race, color, religion, sex, age, national origin, marital status, sexual orientation, gender identity, genetic information, disability and other protected traits, and prohibits retaliation.',
+            'Maryland Fair Employment Practices Act — prohibits discrimination based on race, color, religion, sex, age, national origin, marital status, sexual orientation, gender identity, genetic information, military status and disability, and prohibits retaliation. It generally covers employers with 15 or more employees and protects independent contractors as well as employees.',
             'Title VII of the Civil Rights Act, the Americans with Disabilities Act and the Age Discrimination in Employment Act at the federal level.',
             "County human rights laws in Montgomery County, Prince George's County, Howard County and Baltimore City, each enforced by a local agency.",
             'Maryland Wage Payment and Collection Law and Maryland Wage and Hour Law, along with the federal Fair Labor Standards Act, for unpaid wages and overtime.',
+          ],
+        },
+        {
+          heading: 'Harassment: a broader standard than federal law',
+          paragraphs: [
+            'Under federal law, a hostile work environment claim generally requires harassment that is "severe or pervasive." Maryland law does not. Under the Maryland Fair Employment Practices Act, harassment based on a protected characteristic, including sexual harassment, need not be severe or pervasive to be unlawful. It is enough that, based on all the circumstances, it creates a working environment a reasonable person would see as abusive or hostile, or that submitting to or rejecting it affects employment decisions.',
+            'Maryland harassment claims can be brought against employers with one or more employees, not just larger employers. A harassment complaint can be filed with the Maryland Commission on Civil Rights within two years, and a lawsuit for harassment generally within three years, with that time extended while an agency complaint is pending.',
           ],
         },
         {
@@ -92,6 +99,12 @@ export default function MarylandEmploymentLaw() {
           question: 'What is the deadline to file an EEOC charge in Maryland?',
           answer:
             'Because Maryland has its own fair employment agency, the federal EEOC deadline is generally 300 days from the discriminatory act, rather than the 180 days that applies in some states.',
+        },
+        {
+          question:
+            'Does harassment have to be severe or pervasive in Maryland?',
+          answer:
+            'No. Unlike the federal standard, Maryland law says harassment need not be severe or pervasive to be unlawful. Unwelcome, offensive conduct based on a protected characteristic can qualify if, considering all the circumstances, a reasonable person would find the working environment abusive or hostile. Maryland harassment claims also apply to employers with as few as one employee.',
         },
         {
           question: 'Can my employer fire me for complaining about harassment?',
