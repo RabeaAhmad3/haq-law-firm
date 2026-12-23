@@ -164,7 +164,13 @@ Also refresh the three existing 2024 blog posts. Add Maryland-specific details a
 - [ ] Confirm the services listed are ones she takes. New mentions to check: false arrest, malicious prosecution, religious rights of incarcerated people, religious accommodation claims, unpaid wages.
 - [ ] Confirm consultations can be done by phone/video (stated on `/maryland`).
 - [ ] Confirm the co-counsel fee statement ("does not increase the total fee because of the division") reflects firm policy.
-- [ ] Fill in `federalCourts` and `foundingYear` in `src/lib/site.ts`.
+- [ ] Fill in `federalCourts` in `src/lib/site.ts`, and confirm `foundingYear` (2025, taken from Maheen's LinkedIn).
 - [ ] Confirm the D.C. wording matches her Rule 49 status (e.g., whether she practices under D.C. App. R. 49(c)(8) supervision while her application is pending).
 - [ ] Re-enabling the Resources/blog link: confirm the three 2024 posts are still ones she wants public.
 - [ ] Update `REVIEWED` in `src/lib/related.ts` to the date of her review.
+
+After merging and deploying:
+
+- [ ] Run `npm run indexnow` to notify Bing and other IndexNow engines.
+- [ ] In Google Search Console, request indexing for the new pages (about 10 a day). As of December 2026 Google had crawled only a few pages of the site.
+- [ ] Claim the HalalX listing (halalx.org/listing/maheen-haq). It still shows Maheen's previous firm, phone and email.

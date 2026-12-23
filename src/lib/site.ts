@@ -13,7 +13,7 @@ export const site = {
   phone: '+1-240-490-2868',
   phoneDisplay: '(240) 490-2868',
   email: 'maheen@haqlegal.com',
-  foundingYear: undefined as number | undefined, // TODO: add year the firm opened
+  foundingYear: 2025 as number | undefined, // August 2025, per Maheen's LinkedIn
   attorney: {
     name: 'Maheen Haq',
     jobTitle: 'Attorney at Law',
@@ -21,6 +21,8 @@ export const site = {
       'Georgetown University Law Center',
       'University of Maryland, Baltimore County',
     ],
+    /** Maheen's own profiles. Firm profiles go in `sameAs` below. */
+    sameAs: ['https://www.linkedin.com/in/maheen-haq-9590bb296'],
   },
   licensing: {
     maryland: true,
@@ -36,8 +38,8 @@ export const site = {
     federalCourts: [] as string[],
   },
   /**
-   * Public profiles of the firm or attorney (Google Business Profile,
-   * LinkedIn, Avvo, Justia, Martindale, etc.). Added to schema `sameAs`,
+   * Public profiles of the firm (Google Business Profile, Bing Places,
+   * directories that list the firm, etc.). Added to schema `sameAs`,
    * which is how search engines and AI assistants tie listings to this site.
    * TODO: add each URL once the profile exists.
    */

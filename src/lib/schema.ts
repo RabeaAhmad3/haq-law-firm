@@ -149,7 +149,7 @@ export function firmGraph() {
           'Civil rights litigation',
           'Police accountability',
         ],
-        ...sameAs,
+        sameAs: [...site.attorney.sameAs, ...site.sameAs],
       },
     ],
   }
