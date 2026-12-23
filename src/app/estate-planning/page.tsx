@@ -8,6 +8,9 @@ import { FadeIn } from '@/components/FadeIn'
 import { RootLayout } from '@/components/RootLayout'
 import imageOliveTree from '@/images/estate-planning-olive-tree.png'
 import imageGenerations from '@/images/estate-planning-generations.png'
+import { FaqSection } from '@/components/FaqSection'
+import { JsonLd } from '@/components/JsonLd'
+import { areas, breadcrumbs, service } from '@/lib/schema'
 import { pageMetadata } from '@/lib/metadata'
 
 const planningServices = [
@@ -68,15 +71,58 @@ const planningServices = [
   },
 ]
 
+const description =
+  'Wills, trusts, powers of attorney, medical directives, guardianship, and Islamic estate planning from Haq Law Firm, serving individuals and families.'
+
 export const metadata = pageMetadata(
-  'Estate Planning & Islamic Wills and Trusts',
-  'Wills, trusts, powers of attorney, medical directives, guardianship, and Islamic estate planning from Haq Law Firm, serving individuals and families.',
+  'Estate Planning Attorney — Wills & Trusts',
+  description,
   '/estate-planning',
 )
+
+const faqs = [
+  {
+    question: 'What documents are in a basic estate plan?',
+    answer:
+      'Most plans include a will, a durable financial power of attorney, and an advance medical directive naming a health care agent. Families with minor children add guardian nominations, and many add a revocable living trust.',
+  },
+  {
+    question: 'What is the difference between a will and a trust?',
+    answer:
+      'A will takes effect at death and passes through probate, a public court process. A revocable living trust holds assets during your life and passes them privately to your beneficiaries without probate, and can manage inheritances over time.',
+  },
+  {
+    question: 'How often should I update my estate plan?',
+    answer:
+      'Review it every three to five years and after any major change: marriage, divorce, a birth or death in the family, a move to another state, or a significant change in your assets.',
+  },
+  {
+    question: 'Can my estate plan follow Islamic inheritance rules?',
+    answer:
+      "Yes. An Islamic will or trust can direct that your estate be divided according to fara'id, with up to one-third left to charity or non-heirs, while meeting the legal requirements of your state.",
+  },
+  {
+    question: 'Do beneficiary designations override my will?',
+    answer:
+      'Yes. Retirement accounts, life insurance and payable-on-death accounts go to the beneficiaries named on those accounts, regardless of your will, so they need to be coordinated with your plan.',
+  },
+]
 
 export default function EstatePlanning() {
   return (
     <RootLayout>
+      <JsonLd
+        data={[
+          service({
+            name: 'Estate Planning',
+            path: '/estate-planning',
+            description,
+            serviceType: 'Estate planning',
+            areaServed: [areas.maryland, areas.dc, areas.virginia],
+          }),
+          breadcrumbs([{ name: 'Estate Planning', path: '/estate-planning' }]),
+        ]}
+      />
       <Container className="mt-24 sm:mt-32 lg:mt-40">
         <div className="grid items-center gap-12 lg:grid-cols-[1.15fr_1fr] lg:gap-16">
           <FadeIn>
@@ -236,13 +282,31 @@ export default function EstatePlanning() {
                 your circumstances. We can use that guidance when preparing your
                 plan.
               </p>
-              <Button href="/contact" invert className="mt-8">
-                Schedule a Consultation
-              </Button>
+              <div className="mt-8 flex flex-wrap gap-4">
+                <Button href="/islamic-estate-planning" invert>
+                  Read the Islamic estate planning guide
+                </Button>
+                <Button href="/contact" invert>
+                  Schedule a Consultation
+                </Button>
+              </div>
             </div>
           </FadeIn>
         </Container>
       </section>
+      <FaqSection faqs={faqs} />
+      <Container className="mt-12">
+        <p className="max-w-3xl text-base text-warm-700">
+          Planning under Maryland law? See{' '}
+          <Link
+            href="/maryland/estate-planning"
+            className="font-semibold text-burgundy-900 underline"
+          >
+            Maryland estate planning
+          </Link>{' '}
+          for Maryland probate, witness and tax rules.
+        </p>
+      </Container>
       <ContactSection />
     </RootLayout>
   )

@@ -3,6 +3,8 @@ import { Analytics } from '@vercel/analytics/next'
 
 import '@/styles/tailwind.css'
 import { homeTitle, homeDescription } from '@/lib/metadata'
+import { JsonLd } from '@/components/JsonLd'
+import { firmGraph } from '@/lib/schema'
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://haqlegal.com'),
@@ -11,21 +13,6 @@ export const metadata: Metadata = {
     default: homeTitle,
   },
   description: homeDescription,
-  keywords: [
-    'estate planning attorney',
-    'wills and trusts lawyer',
-    'Islamic will lawyer',
-    'Islamic estate planning',
-    'Muslim estate planning attorney',
-    'power of attorney',
-    'civil rights attorney',
-    'employment discrimination lawyer',
-    'sexual harassment attorney',
-    'civil rights law firm',
-    'workplace discrimination',
-    'Maheen Haq',
-    'Haq Law Firm',
-  ],
   openGraph: {
     title: homeTitle,
     description: homeDescription,
@@ -35,7 +22,7 @@ export const metadata: Metadata = {
     type: 'website',
   },
   twitter: {
-    card: 'summary',
+    card: 'summary_large_image',
     title: homeTitle,
     description: homeDescription,
   },
@@ -48,6 +35,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className="h-full bg-burgundy-950 text-base antialiased">
       <body className="flex min-h-full flex-col">
+        <JsonLd data={firmGraph()} />
         {children}
         <Analytics />
       </body>

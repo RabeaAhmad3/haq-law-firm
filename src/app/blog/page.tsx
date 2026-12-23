@@ -11,12 +11,13 @@ import { PageIntro } from '@/components/PageIntro'
 import { RootLayout } from '@/components/RootLayout'
 import { formatDate } from '@/lib/formatDate'
 import { loadArticles } from '@/lib/mdx'
+import { pageMetadata } from '@/lib/metadata'
 
-export const metadata: Metadata = {
-  title: 'Resources',
-  description:
-    'Legal resources and insights to help you understand your rights and navigate complex legal situations.',
-}
+export const metadata: Metadata = pageMetadata(
+  'Legal Resources & Guides',
+  'Plain-language guides from attorney Maheen Haq on estate planning, Islamic wills, workplace discrimination, and civil rights.',
+  '/blog',
+)
 
 export default async function Blog() {
   let articles = await loadArticles()
@@ -26,7 +27,8 @@ export default async function Blog() {
       <PageIntro eyebrow="Resources" title="Legal Insights & Resources">
         <p>
           Stay informed about your legal rights with articles and resources
-          designed to help you understand employment law, civil rights, and more.
+          designed to help you understand employment law, civil rights, and
+          more.
         </p>
       </PageIntro>
 
@@ -61,7 +63,9 @@ export default async function Blog() {
                             <div className="font-semibold">
                               {article.author.name}
                             </div>
-                            <div className="text-warm-600">{article.author.role}</div>
+                            <div className="text-warm-600">
+                              {article.author.role}
+                            </div>
                           </div>
                         </dd>
                       </dl>

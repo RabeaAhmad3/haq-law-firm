@@ -163,7 +163,7 @@ function IslamicPlanningPreview() {
             and meet the legal requirements of their state.
           </p>
           <Link
-            href="/estate-planning#islamic-estate-planning"
+            href="/islamic-estate-planning"
             className="mt-6 inline-flex text-base font-semibold text-burgundy-600 underline underline-offset-4"
           >
             Explore Islamic Estate Planning{' '}
@@ -186,61 +186,9 @@ function IslamicPlanningPreview() {
 
 export const metadata = pageMetadata(homeTitle, homeDescription, '/')
 
-const jsonLd = {
-  '@context': 'https://schema.org',
-  '@type': 'Attorney',
-  name: 'Maheen Haq',
-  alternateName: 'Haq Law Firm',
-  description: homeDescription,
-  url: 'https://haqlegal.com',
-  telephone: '+1-240-490-2868',
-  email: 'maheen@haqlegal.com',
-  knowsAbout: [
-    'Estate Planning',
-    'Islamic Estate Planning',
-    'Wills and Trusts',
-    'Power of Attorney',
-    'Medical Directives',
-    'Guardianship Planning',
-    'Employment Discrimination',
-    'Civil Rights',
-    'Sexual Harassment',
-    'Workplace Discrimination',
-    'Wrongful Termination',
-    'Police Misconduct',
-    'Whistleblower Protection',
-  ],
-  priceRange: '$$',
-  '@graph': [
-    {
-      '@type': 'LegalService',
-      name: 'Haq Law Firm',
-      url: 'https://haqlegal.com',
-      description: homeDescription,
-      serviceType: [
-        'Estate Planning',
-        'Islamic Estate Planning',
-        'Wills and Trusts',
-        'Employment Discrimination',
-        'Civil Rights',
-        'Wrongful Termination',
-        'Workplace Harassment',
-      ],
-      provider: {
-        '@type': 'Attorney',
-        name: 'Maheen Haq',
-      },
-    },
-  ],
-}
-
 export default function Home() {
   return (
     <RootLayout>
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
       <Hero />
       <PracticeAreas />
       <IslamicPlanningPreview />

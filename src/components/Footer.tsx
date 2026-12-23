@@ -4,18 +4,31 @@ import { Container } from '@/components/Container'
 import { FadeIn } from '@/components/FadeIn'
 import { Logo } from '@/components/Logo'
 import { practiceAreas } from '@/lib/practiceAreas'
+import { licensingStatement } from '@/lib/site'
 
 const navigation = [
   {
     title: 'Practice Areas',
-    links: practiceAreas,
+    links: [
+      ...practiceAreas,
+      { title: 'Islamic Estate Planning', href: '/islamic-estate-planning' },
+    ],
+  },
+  {
+    title: 'Areas We Serve',
+    links: [
+      { title: 'Maryland', href: '/maryland' },
+      { title: 'Washington, D.C.', href: '/washington-dc' },
+      { title: 'Virginia', href: '/virginia' },
+      { title: 'Co-Counsel & Referrals', href: '/co-counsel' },
+    ],
   },
   {
     title: 'Firm',
     links: [
       { title: 'Home', href: '/' },
       { title: 'About', href: '/about' },
-      // { title: 'Resources', href: '/blog' },
+      { title: 'Resources', href: '/blog' },
       { title: 'Contact', href: '/contact' },
     ],
   },
@@ -24,7 +37,7 @@ const navigation = [
 function Navigation() {
   return (
     <nav>
-      <ul role="list" className="grid grid-cols-2 gap-8">
+      <ul role="list" className="grid grid-cols-2 gap-8 sm:grid-cols-3">
         {navigation.map((section, sectionIndex) => (
           <li key={sectionIndex}>
             <div className="font-display text-sm font-semibold tracking-wider text-burgundy-900">
@@ -92,8 +105,8 @@ export function Footer() {
             <Logo />
           </Link>
           <div className="text-right">
-            <p className="mb-2 text-sm text-warm-700">
-              Maheen Haq is licensed in Maryland.
+            <p className="mb-2 max-w-xl text-sm text-warm-700 sm:ml-auto">
+              {licensingStatement()}
             </p>
             <p className="text-sm text-warm-700">
               © Haq Law Firm {new Date().getFullYear()}. All rights reserved.

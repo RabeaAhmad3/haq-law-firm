@@ -10,6 +10,9 @@ import { PageIntro } from '@/components/PageIntro'
 import { SectionIntro } from '@/components/SectionIntro'
 import imageMaheen from '../../../maheenhaq.png'
 import { RootLayout } from '@/components/RootLayout'
+import { JsonLd } from '@/components/JsonLd'
+import { breadcrumbs, ids } from '@/lib/schema'
+import { site } from '@/lib/site'
 
 function Biography() {
   return (
@@ -242,6 +245,20 @@ export const metadata = pageMetadata(
 export default function About() {
   return (
     <RootLayout>
+      <JsonLd
+        data={[
+          {
+            '@context': 'https://schema.org',
+            '@type': 'ProfilePage',
+            '@id': `${site.url}/about#webpage`,
+            url: `${site.url}/about`,
+            name: 'About Maheen Haq',
+            mainEntity: { '@id': ids.attorney },
+            isPartOf: { '@id': ids.website },
+          },
+          breadcrumbs([{ name: 'About', path: '/about' }]),
+        ]}
+      />
       <PageIntro eyebrow="About" title="Meet Maheen Haq" />
 
       <Biography />
